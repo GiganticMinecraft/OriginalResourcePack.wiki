@@ -8,4 +8,5 @@
 1. [README.md](https://github.com/GiganticMinecraft/OriginalResourcePack/blob/main/README.md)の謝辞セクションを必要に応じて更新する
 1. 上記変更を`main`ブランチにコミットしてプッシュする
 1. GitHub Actionsから`Release resource pack`というアクションを当該ブランチで手動実行する  
-→Releaseにzipファイルがアップロードされます。それを用いて、サーバー内のリソースパック等必要な更新を行ってください。具体的な手順については[こちら](https://redmine.seichi.click/projects/server/wiki/%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%83%86%E3%82%AF%E3%82%B9%E3%83%81%E3%83%A3%E6%9B%B4%E6%96%B0%E6%89%8B%E9%A0%86)を参照してください、
+→Releaseにzipファイルがアップロードされます。
+1. サーバー内のリソースパック等必要な更新を行ってください。具体的な手順については[こちら](https://redmine.seichi.click/projects/server/wiki/%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%83%86%E3%82%AF%E3%82%B9%E3%83%81%E3%83%A3%E6%9B%B4%E6%96%B0%E6%89%8B%E9%A0%86)を参照してください、
