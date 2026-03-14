@@ -12,4 +12,4 @@
 1. レビューを受けてマージしてもらう（する）
 1. [GitHub Actions > `Release resource pack`](https://github.com/GiganticMinecraft/OriginalResourcePack/actions/workflows/release.yml)を`main`ブランチで手動実行する  
 →Releaseにzipファイルがアップロードされる。
-1. サーバーへの反映は、[seichi_infra](https://github.com/GiganticMinecraft/seichi_infra)リポジトリのRenovateや[GitHub Actions](https://github.com/GiganticMinecraft/seichi_infra/blob/main/.github/workflows/verify-and-update-resource-pack-sha1.yaml)が実施するので、手順としてはこれで完了。
+1. サーバーへの反映（ロビーサーバーの`server.properties`の更新）は、[seichi_infra](https://github.com/GiganticMinecraft/seichi_infra)リポジトリのRenovateや[GitHub Actions](https://github.com/GiganticMinecraft/seichi_infra/blob/main/.github/workflows/verify-and-update-resource-pack-sha1.yaml)が実施するので、手順としてはこれで完了。
